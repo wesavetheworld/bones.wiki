@@ -7,7 +7,6 @@ so be sure to check back often if you are a frequent user.
 
 Designed by Eddie Machado
 http://themble.com/bones
-eddie@themble.com
 
 Special Thanks to:
 Paul Irish & the HTML5 Boilerplate

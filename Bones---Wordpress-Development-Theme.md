@@ -15,11 +15,3 @@ Andrew Rogers for code optimization
 David Dellanave for speed & code optimization
 and several other developers. :)
 
-For support and or questions please head over to these helpful pages:
-
-Documentation:
-http://themble.com/documentation/bones-documentation/
-
-Submit Bugs & or Fixes:
-http://themble.com/bones/dev/
-
